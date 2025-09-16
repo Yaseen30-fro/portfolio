@@ -1,0 +1,200 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: "Ubuntu", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+
+
+body {
+    /* Add your custom styles here */
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color:#19183B ;
+    color: aliceblue;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+    
+}
+.nav-item{
+    margin-left: 2rem;
+}
+
+.navbar {
+    background-color: #E7F2EF; /* Light gray background */
+    padding: 1rem;
+    opacity: 0.8; /* Slightly transparent */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    position: fixed;
+    top: 0;
+    z-index: 100;
+    width: 100%;
+    transition: 0.5s ease;
+}
+.navbar a {
+    color: #333; /* Dark text color */
+    text-decoration: none;
+    padding: 8px;
+    transition: color 0.3s ease;
+    font-weight: 800;
+
+}
+.nav-link:hover {
+    color: #E7F2EF;
+background-color: #708993;
+border-radius: 50px;
+transition: 0.7s;
+scale: 1.1;
+}
+.about{
+    margin-top: 5rem;
+    margin-bottom: 5rem;
+    margin-left: 2rem;
+}
+
+.abt-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5rem;
+}
+.abt-text{
+    margin-left: -5px;
+    flex: 1;
+    text-align: center;
+}
+.abt-img img{
+    flex: 1;
+    width: 500px;
+    height: 50%;
+    border-radius: 5%;
+    opacity: 0.7;
+    border: 5px solid #708993;
+    margin-right: 30px;
+    transition: 0.5s ease;
+    box-shadow: -6px 10px 30px 0px rgba(116, 118, 118, 0.695);
+    margin-top: 50px;
+}
+img:hover{
+    opacity: 1;
+    transition: 0.5s ease;
+     box-shadow: -6px 10px 30px 0px rgba(0, 255, 255, 0.695);
+}
+
+.services{
+    width: fit-content;
+    background-color:#708993 ;
+    color: #19183B;
+    padding: 2rem;
+    border-radius: 10px;
+    margin: 3rem 1rem;
+    text-align: center;
+    box-shadow: -6px 10px 30px 0px rgb(61, 129, 255);
+    opacity: 0.8;
+    transition: 0.7s ease-out;
+
+}
+
+.services:hover{
+    opacity: 1;
+    transition: 0.7s ease-out;
+}
+
+.card{
+    cursor: pointer;
+    box-shadow: -6px 10px 30px 0px rgba(116, 118, 118, 0.695);
+    transition: 0.2s ease-in;
+}
+
+
+.card:hover{
+    box-shadow: -6px 10px 30px 0px rgb(9, 93, 250);
+    opacity: 0.9;
+    transition: ease-out 0.7s;
+}
+
+.services .images{
+    width: 100%;
+    height: 100%;
+}
+
+.list-items a{
+
+
+    margin: 50px;
+
+}
+.contact{
+    text-align: center;
+    margin-top: 5rem;
+    margin-bottom: 40px;
+    
+}
+.contact-text{
+    margin-bottom: 3rem;
+}
+
+.list-items a i{
+    margin-right: 3px;
+}
+
+.whatsApp:hover{
+     color: #14e206;
+    scale: 1.2;
+    transition: 0.5s ease;
+}
+
+.linked-in:hover{
+      color: #06bae2;
+    scale: 1.2;
+    transition: 0.5s ease;
+}
+
+.gmail:hover{
+      color: #e20606;
+    scale: 1.2;
+    transition: 0.5s ease-out;
+}
+.facebook:hover{
+      color: #8db3fb;
+    scale: 1.2;
+    transition: 0.5s ease;
+}
+
+.navbar-brand{
+    font-weight: bold;
+    font-size: 1.5rem;
+    color: #333;
+}
+.navbar-brand:hover{
+    color: #04ae81;
+    transition: 0.5s ease;
+    scale: 1.1; 
+}
+.my-work{
+ width: fit-content;
+    background-color:#708993 ;
+    color: #19183B;
+    padding: 2rem;
+    border-radius: 10px;
+    margin: 3rem 1rem;
+    text-align: center;
+    box-shadow: -6px 10px 30px 0px rgb(61, 129, 255);
+    opacity: 0.6;
+    transition: 0.7s ease-out;
+    margin-bottom: 5rem;
+}
+
+.my-work:hover{
+    opacity: 1;
+    transition: 0.7s ease-out;
+}
